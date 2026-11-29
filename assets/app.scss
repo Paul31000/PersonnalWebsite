@@ -1,4 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Commissioner:wght@100..900&family=Faster+One&display=swap');
+@font-face {
+    font-family: "unbutton";
+    src: url("./police/unbutton.ttf")format("truetype");
+}
+@font-face {
+    font-family: "Bodoque";
+    src: url("./police/Bodoque.ttf")format("truetype");
+}
 
 .padding{
     padding-top: 100px;
@@ -16,7 +24,7 @@ header{
     grid-template-rows: 20% 20% 20% 20% 20%;
 }
 
-header > h1{
+header > .titre{
     grid-row-start: 2;
     grid-row-end: 3;
     grid-column-start: 2;
@@ -33,17 +41,14 @@ header > .h2-header{
 }
 
 h1{
-    font-family: 'Faster One', system-ui;
-    color: rgb(253, 0, 0);
-    font-size: 50px;
-    margin: 0px;
+    display: none;
 }
 
 h2{
     font-family: "Archivo Narrow", sans-serif;
     font-size: 20px;
     margin: 0px;
-   background-color:rgb(0,20,253);
+   background-color:rgb(255,20,253);
    color: white;
    padding: 0px 0px;
 }
@@ -71,12 +76,18 @@ h3{
     color: rgb(0,20,253);
 }
 
+label{
+   font-family: "Archivo Narrow", sans-serif; 
+}
+
 header > .nav-group.scrolled{
     position:fixed; 
     top: -16px;
 }
 
-
+br{
+    white-space: 5px;
+}
 
 .progress-container {
   width: 100%;
@@ -125,11 +136,11 @@ nav > ul > li {
 }
 
 nav > ul > li:hover{
-    background-color: rgb(165, 181, 255);
+    background-color: rgb(255, 0, 255);
 }
 
 nav > ul > li:hover > a{
-    color: rgb(0,20,253);
+    color: rgb(0,0,255);
 }
 
 nav > ul > li > a{
@@ -176,8 +187,8 @@ section > ul > li > ul > li {
 }
 
 .link:hover{
-    background-color: rgb(165, 181, 255);
-    color: rgb(0,20,253);
+    background-color: rgb(255,0, 255);
+    color: rgb(0,0,255);
 }
 
 .center{
@@ -188,8 +199,8 @@ section > ul > li > ul > li {
 .largeur-700{
     width: 700px;
     padding: 0px 100px;
-    border-left: solid 1px rgb(0,20,253);
-    border-right: solid 3px rgb(0,20,253);
+    border-left: solid 1px rgb(84, 253, 0);
+    border-right: solid 3px rgb(253, 0, 207);
 }
 
 

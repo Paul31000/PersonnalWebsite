@@ -89,6 +89,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         
         <header>
             <h1>Digital services</h1>
+            <img class="titre" src=<?php echo $package->getUrl('public/build/images/digital-services-rose.png')?> alt="bandeau-data">
             <img class="bandeau-haut" src=<?php echo $package->getUrl('public/build/images/Electric_Blue_Data_Track2.png')?> alt="bandeau-data">
             <div class="h2-header">
             <h2>IT improvement</h2></div>
@@ -128,9 +129,42 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     <section id="one-word">
                         <h3>One word about what I can do</h3>
                                 <ul>
-                                <li>IT development.</li>
-                                <li>Advice about digital network.</li>
-                                <li>Housing setup for disabled or elder people.</li>
+                                <li>From IT dev to Devops. 
+                                    <p>I succesfully studied IT at universite Paul Sabatier at toulouse. I always practiced management of systems coming threw creating websites.
+                                    I like what is called in IT: devops. A devops is concerned by connecting pieces of IT together. </p>
+                                    <p>It is at the frontier of hacking, because
+                                    it is highly underground, low documented and intuitive. At least it is for me!  </p>
+                                    <p>Moreoven, IA changed development so radicaly, that you can
+                                     imagine and create your entire own softwares that you could not even imagine before. Since I can do:</p> 
+                                </li>
+                                <li>IT development.
+                                    <p>I have made many websites and if I had to choose what I like best, It would be drupal. It 
+                                        is a web content manager, means it manages small articles that you make. They are fully customisable. 
+                                        It can be a paragraph, a main picture. You make your rules. Ones again it is fully customisable, the content is organized 
+                                        with content type. It can be recipes, hot news, projects you made. Drupal is a great backend,
+                                         and the front is rather old school.</p> 
+                                         <p> Wordpress is also a content manager, but has a front more customisable. It is slower and more user friendly 
+                                         for editing content. I must say that a good developpment concerning content manager is something that the user can modify, and my experience
+                                          is that it is not easy to make. At least to look after a change an unexperienced user make as nice as when the website was delivered.</p>  
+                                          <p>Now that I know that this is a critical point I would do things differently.</p>  
+                                    </p>
+                                    <p> I am also used to make symfony websites. They can take very different aspects, but I used this backend framework
+                                        to do ticket like apps.
+                                    </p>
+                                </li>
+                            
+                                <li>Advice about digital network.
+                                    <p>Ones again I like to listen to people, and connecting them threw IT.
+                                        Managing phone and computer, often with different OS can be a headache. If you worry about saving pictures,
+                                    contact details, or notes I could be your man. Making scripts to transfer one format to another or  can be a game changer.</p>
+                                </li>
+                                <li>Housing setup for disabled or elder people.
+                                    <p><a class="link" href="https://www.youtube.com/watch?v=_-nV3CUIixc&t=472s">He helps his mother with her alzheimer</a> 
+                                    I was deeply concerned with this testimony. He describes,
+                                    how he develops an entire ecosystem to communicate with his mother, using AI. As I use it to do my work, and I maintain
+                                the websites I developped, I am used to high technology networks. Here it is a true step to embrace devops, wich is what I love.
+                                </p>
+                                </li>
                                 </ul>
                     </section>
                 </div>
@@ -206,6 +240,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                             <li>PostgresSql, Mysql</li>
                             <li>Docker, Git</li>
                             <li>O2switch</li>
+                            <li>windows, linux</li>
+                            <li>IOS, android</li>
                         </ul>
                     </section>
                 </div>
@@ -290,8 +326,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                             <p>I Was graduated as architect in 2012, and worked in some offices well knowed.
                             In 2019, as my experiences in housing developpment were poored, I decided
                             to give my profile a more technical dimension and was student at Universite
-                            Paul Sabatier in computer technology. Since, I was developper at Humans connexion,
-                            during one year, and engineer at Inrae during three years.</p>
+                            Paul Sabatier in computer technology. Since, I got five years of experience working for humans connexion or INRAE.</p>
 
                             <p>I focus on the developpment of websites with frameworks, like
                             symfony wordpress and drupal. My experience at inrae was interesting,
