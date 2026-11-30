@@ -76,7 +76,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <meta name="description" content="IT assistant Toulouse, Help for your projects,
          website developpment, advice for organizing your apps and devices, 
          New performance IT connection for disabled people">
-        <meta name="keywords" content="AI dev, fullstack toulouse, IT advice, Development of connected house for disabled people">
+         <link rel="icon" href="<?php echo $package->getUrl('public/build/images/digital-services-thumbnail.png')?>">
+        <meta name="keywords" content="AI dev, fullstack toulouse, IT advice, Development, disabled people">
         <title>Digital services</title>
         <!-- <link rel="icon" href=""> -->
         <link rel="stylesheet" type="text/css" href=<?php echo $package->getUrl('public/build/app.css')?> >
@@ -89,10 +90,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         
         <header>
             <h1>Digital services</h1>
-            <img class="titre" src=<?php echo $package->getUrl('public/build/images/digital-services-rose.png')?> alt="bandeau-data">
-            <img class="bandeau-haut" src=<?php echo $package->getUrl('public/build/images/Electric_Blue_Data_Track2.png')?> alt="bandeau-data">
+            <img class="titre" src=<?php echo $package->getUrl('public/build/images/digital-services4.png')?> alt="bandeau-data">
+            <img class="bandeau-haut" src=<?php echo $package->getUrl('public/build/images/Electric_Blue_Data_Track2.jpg')?> alt="bandeau-data">
             <div class="h2-header">
-            <h2>IT improvement</h2></div>
+            <h2>IT passion</h2></div>
         </header>
         
         
