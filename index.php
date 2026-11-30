@@ -89,11 +89,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <body>
         
         <header>
-            <h1>Digital services</h1>
-            <img class="titre" src=<?php echo $package->getUrl('public/build/images/digital-services4.png')?> alt="bandeau-data">
-            <img class="bandeau-haut" src=<?php echo $package->getUrl('public/build/images/Electric_Blue_Data_Track2.jpg')?> alt="bandeau-data">
-            <div class="h2-header">
-            <h2>IT passion</h2></div>
+            <h1 class="titre">Digital services</h1>
+            <img class="bandeau-haut" src=<?php echo $package->getUrl('public/build/images/background-top.jpg')?> alt="bandeau-data">
         </header>
         
         

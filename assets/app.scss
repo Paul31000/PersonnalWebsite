@@ -11,18 +11,18 @@ section{
 }
 
 header{
-    aspect-ratio: 4.5;
+    aspect-ratio: 1500/239;
     display: grid;
     grid-template-columns: repeat(10, 10%);
     grid-template-rows: 20% 20% 20% 20% 20%;
 }
 
 header > .titre{
-    grid-row-start: 2;
+    grid-row-start: 1;
     grid-row-end: 4;
     grid-column-start: 2;
     grid-column-end: 7;
-    height: 157px;
+    font-size: 92px;
 }
 
 header > .h2-header{
@@ -34,7 +34,8 @@ header > .h2-header{
 }
 
 h1{
-    display: none;
+    font-family: "Commissioner";
+    color: white;
 }
 
 h2{
@@ -192,7 +193,7 @@ section > ul > li > ul > li {
 .largeur-700{
     width: 700px;
     padding: 0px 100px;
-    border-left: solid 3px rgb(177,181,105);
+    border-left: solid 3px rgb(209,81,200);
     border-right: solid 3px rgb(209,81,200);
 }
 
@@ -291,7 +292,7 @@ body {
 
 @media (max-width: 1400px) {
     header > .titre{
-        height: 100px;
+        font-size: 100px;
     }
 }
 
@@ -301,7 +302,7 @@ body {
         grid-row-end: 3;
         grid-column-start: 2;
         grid-column-end: 8;
-        height: 80px;
+        font-size: 80px;
     }
     
     .largeur-700 {
@@ -326,7 +327,7 @@ body {
         grid-row-end: 5;
         grid-column-start: 2;
         grid-column-end: 10;
-        height: 60px;
+        font-size: 60px;
     }
 
     nav > ul > li > a{
@@ -402,7 +403,7 @@ body {
         grid-row-end: 5;
         grid-column-start: 2;
         grid-column-end: 10;
-        height: 45px;
+        font-size: 45px;
     }
 
     nav > ul > li > a{
