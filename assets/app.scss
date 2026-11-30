@@ -410,7 +410,7 @@ body {
     // scrollable slider, les images sont uniformisees pour respecter le ratio
     div.scroll-container {
     aspect-ratio: 1900/900;
-    height: 180px;
+    height: 150px;
     border: solid 2px rgb(48,1,255);
     overflow-x: hidden;
     overflow-y: hidden;
@@ -433,7 +433,7 @@ body {
     margin: 10px 20px 10px 20px;
     aspect-ratio: 1900/900;
     width: auto;
-    height:180px;
+    height:150px;
     }
 
     .container{
