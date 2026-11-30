@@ -406,6 +406,43 @@ body {
 }
 
 @media (max-width: 420px) {
+
+    // scrollable slider, les images sont uniformisees pour respecter le ratio
+    div.scroll-container {
+    aspect-ratio: 1900/900;
+    height: 180px;
+    border: solid 2px rgb(48,1,255);
+    overflow-x: hidden;
+    overflow-y: hidden;
+    display: flex;
+    flex-direction: row;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: auto;
+    }
+
+    div.scroll-container:hover {
+    overflow-x: auto;
+    }
+
+    div.scroll-container > div {
+    aspect-ratio: 1900/900;
+    scroll-snap-align: start;
+    }
+
+    div.scroll-container > div > img {
+    margin: 10px 20px 10px 20px;
+    aspect-ratio: 1900/900;
+    width: auto;
+    height:180px;
+    }
+
+    .container{
+        margin: 150px 0px;
+        display: flex;
+        justify-content: center;
+        position: relative;
+    }
+
     header > .titre{
         grid-row-start: 2;
         grid-row-end: 5;
