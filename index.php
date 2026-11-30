@@ -76,7 +76,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <meta name="description" content="IT assistant Toulouse, Help for your projects,
          website developpment, advice for organizing your apps and devices, 
          New performance IT connection for disabled people">
-         <link rel="icon" href="<?php echo $package->getUrl('public/build/images/digital-services-thumbnail.png')?>">
+         <link rel="icon" href="<?php echo $package->getUrl('public/build/images/digi-thumb.png')?>">
         <meta name="keywords" content="AI dev, fullstack toulouse, IT advice, Development, disabled people">
         <title>Digital services</title>
         <!-- <link rel="icon" href=""> -->
