@@ -390,6 +390,22 @@ body {
 }
 
 @media (max-width: 420px) {
+    nav:hover > ul{
+        display: contents;
+    }
+
+    nav > ul{
+        content: url('/public/build/images/menu.png');
+    }
+
+    nav > ul > li > .link-nav{
+        display: block;
+        position: relative;
+        z-index: 101;
+        color: white;
+        text-decoration: none;
+        padding: 5px 15px;
+    }
 
     div.scroll-container {
         height: 150px;
