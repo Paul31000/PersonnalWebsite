@@ -98,6 +98,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <main>
             <div class="nav-group">
                 <nav> 
+                    <img src=<?php echo $package->getUrl('/public/build/images/menu.png')?> alt="Menu">
                     <ul>
                         <li><a class='link-nav' href="#one-word"><div class="ang">One word about what I can do</div><div class="fr">Un mot de ce que je propose</div></a></li>
                         <li><a class='link-nav' href="#mes-references"><div class="ang">Some of my projects</div><div class="fr">Quelques projets</div></a></li>

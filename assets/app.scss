@@ -291,6 +291,10 @@ body {
     margin: 0;
 }
 
+nav > img{
+    display:none;
+}
+
 @media (max-width: 1400px) {
     header > .titre{
         font-size: 70px;
@@ -390,12 +394,34 @@ body {
 }
 
 @media (max-width: 420px) {
-    nav:hover > ul{
-        display: contents;
+    nav{
+        position: relative;
+        min-height: 44px;
+    }
+
+    nav:hover > ul,
+    nav:focus-within > ul{
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        margin: 0;
+        padding: 8px 0;
+        background-color: rgb(48,1,255);
     }
 
     nav > ul{
-        content: url('/public/build/images/menu.png');
+        display: none;
+    }
+
+    nav > img{
+        display:block;
+        width: 44px;
+        height: 44px;
+        margin-left: 8px;
+        cursor: pointer;
     }
 
     nav > ul > li > .link-nav{
@@ -445,7 +471,7 @@ body {
         width: 100%;
         height: 1px;
         position: absolute;
-        top: 155px;
+        top: 49px;
     }
 
 }
