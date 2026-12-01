@@ -25,6 +25,7 @@ header > .titre{
     font-size: 92px;
 }
 
+
 header > .h2-header{
     grid-row-start: 5;
     grid-row-end: 6;
@@ -133,11 +134,11 @@ nav > ul > li:hover{
     background-color: rgb(209,81,200);
 }
 
-nav > ul > li:hover > a{
+nav > ul > li:hover > .link-nav{
     color: rgb(48,1,255);
 }
 
-nav > ul > li > a{
+nav > ul > li > .link-nav{
     display: block;
     position: relative;
     z-index: 101;
@@ -294,6 +295,10 @@ body {
     header > .titre{
         font-size: 70px;
     }
+}
+
+.hidden{
+    display: none;
 }
 
 @media (max-width: 960px) {

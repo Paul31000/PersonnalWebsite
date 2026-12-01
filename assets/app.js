@@ -3,4 +3,5 @@ import "./app.scss";
 import "./calendar.js";
 import "./scrollbar.js";
 import "./slider.js";
+import "./switchLanguage.js";
 
