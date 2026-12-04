@@ -99,7 +99,9 @@ br{
 
 .mybar2{
     content: " ";
-    border-bottom: solid 4px rgb(48,1,255);
+    border: solid 2px rgb(209,81,200);
+    border-radius: 25px;
+    background-color: rgb(209,81,200);
     position: absolute;
     padding: 1px 0px;
     width: 76px;
@@ -307,7 +309,7 @@ nav > img{
 
 @media (max-width: 960px) {
     header > .titre{
-        grid-row-start: 2;
+        grid-row-start: 1;
         grid-row-end: 3;
         grid-column-start: 2;
         grid-column-end: 8;
@@ -327,12 +329,46 @@ nav > img{
         height: 45vw;
         border: solid 2px rgb(47,1,255);
     }
+
+    nav{
+        position: relative;
+        min-height: 44px;
+    }
+
+    nav:hover > ul,
+    nav:focus-within > ul{
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        margin: 0;
+        padding: 8px 0;
+        background-color: rgb(48,1,255);
+    }
+
+    nav > ul{
+        display: none;
+    }
+
+    nav > img{
+        display:block;
+        width: 44px;
+        height: 44px;
+        margin-left: 8px;
+        cursor: pointer;
+    }
+
+    nav > ul > li > .link-nav{
+        padding: 5px 15px;
+    }
 }
 
 
 @media (max-width: 768px) {
     header > .titre{
-        grid-row-start: 2;
+        grid-row-start: 1;
         grid-row-end: 5;
         grid-column-start: 2;
         grid-column-end: 10;
@@ -394,44 +430,7 @@ nav > img{
 }
 
 @media (max-width: 420px) {
-    nav{
-        position: relative;
-        min-height: 44px;
-    }
 
-    nav:hover > ul,
-    nav:focus-within > ul{
-        display: flex;
-        flex-direction: column;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        margin: 0;
-        padding: 8px 0;
-        background-color: rgb(48,1,255);
-    }
-
-    nav > ul{
-        display: none;
-    }
-
-    nav > img{
-        display:block;
-        width: 44px;
-        height: 44px;
-        margin-left: 8px;
-        cursor: pointer;
-    }
-
-    nav > ul > li > .link-nav{
-        display: block;
-        position: relative;
-        z-index: 101;
-        color: white;
-        text-decoration: none;
-        padding: 5px 15px;
-    }
 
     div.scroll-container {
         height: 150px;
@@ -445,7 +444,7 @@ nav > img{
     }
 
     header > .titre{
-        grid-row-start: 2;
+        grid-row-start: 1;
         grid-row-end: 5;
         grid-column-start: 2;
         grid-column-end: 10;

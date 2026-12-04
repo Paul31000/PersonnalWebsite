@@ -160,7 +160,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                                         <p>J'ai fait de nombreux sites et si je devais choisir le CMS que je préfère, ce serait drupal.
                                             C'est un manager de contenu, ce qui veut dire qu'il permet d'organiser de petits articles, 
                                             ils sont entièrement personnalisables, cela peut 
-                                            être constitué d'un paragraphe, une image principale, une liste.. Vous faites vos règles!
+                                            être constitué d'un paragraphe, une image principale, une liste... Vous faites vos règles!
                                             Le contenu est organisé en type de contenus. Cela peut être des recettes, des nouvelles, des projets construits... 
                                             Drupal est un bon éditeur de contenu, mais ses "interactions" sont assez datées.</p> 
                                          <p> Wordpress est aussi un éditeur de contenu mais à une "face" visible plus moderne, 
@@ -234,7 +234,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </div>
 
             <div class="container">
-                <img class="image-milieu" src=<?php echo $package->getUrl('public/build/images/cobalt2.png')?> alt="bandeau-data">
+                <img class="image-milieu" src=<?php echo $package->getUrl('public/build/images/fondsite6_edited1.png')?> alt="bandeau-data">
                 <div id="bar-mouvante1" class="mybar2"></div>
             </div>
             
@@ -320,7 +320,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </div>
 
             <div class="container">
-                <img class="image-milieu" src=<?php echo $package->getUrl('public/build/images/cobalt2.png')?> alt="bandeau-data">
+                <img class="image-milieu" src=<?php echo $package->getUrl('public/build/images/fondsite6_edited7.png')?> alt="bandeau-data">
                 <div id="bar-mouvante2" class="mybar2"></div>
             </div>
             
@@ -342,7 +342,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </div>
 
             <div class="container">
-                <img class="image-milieu" src=<?php echo $package->getUrl('public/build/images/cobalt2.png')?> alt="bandeau-data">
+                <img class="image-milieu" src=<?php echo $package->getUrl('public/build/images/fondsite6_edited3.png')?> alt="bandeau-data">
                 <div id="bar-mouvante3" class="mybar2"></div>
             </div>
             
@@ -368,7 +368,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </div>
 
             <div class="container">
-                <img class="image-milieu" src=<?php echo $package->getUrl('public/build/images/cobalt2.png')?> alt="bandeau-data">
+                <img class="image-milieu" src=<?php echo $package->getUrl('public/build/images/fondsite6_edited4.png')?> alt="bandeau-data">
                 <div id="bar-mouvante4" class="mybar2"></div>
             </div>
             
@@ -409,7 +409,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </div>
 
             <div class="container">
-                <img class="image-milieu" src=<?php echo $package->getUrl('public/build/images/cobalt2.png')?> alt="bandeau-data">
+                <img class="image-milieu" src=<?php echo $package->getUrl('public/build/images/fondsite6_edited5.png')?> alt="bandeau-data">
                 <div id="bar-mouvante5" class="mybar2"></div>
             </div>
             
@@ -461,7 +461,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 </div>
             </div>
             <div class="container">
-                <img class="image-milieu" src=<?php echo $package->getUrl('public/build/images/cobalt2.png')?> alt="bandeau-data">
+                <img class="image-milieu" src=<?php echo $package->getUrl('public/build/images/fondsite6_edited6.png')?> alt="bandeau-data">
                 <div id="bar-mouvante6" class="mybar2"></div>
             </div>
         </main>
